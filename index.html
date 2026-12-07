@@ -1,84 +1,141 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <title>Andry Herinandrianina | Systèmes et réseaux</title>
+    <meta
+      name="description"
+      content="Portfolio d'Andry Herinandrianina, développeur informatique junior spécialisé en systèmes et réseaux."
+    />
+    <meta name="theme-color" content="#58701f" />
+    <meta property="og:title" content="Andry Herinandrianina | Systèmes et réseaux" />
+    <meta
+      property="og:description"
+      content="Découvrez mes projets, mes compétences techniques et mes coordonnées."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./assets/profile-pic-2.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+    />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
   <body>
+    <div id="scroll-progress" aria-hidden="true"></div>
     <nav id="desktop-nav">
       <div class="logo">Herinandrianina</div>
       <div>
         <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#experience">Compétences</a></li>
+          <li><a href="#projects">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+      </button>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">Herinandrianina</div>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+      </button>
+      <div class="hamburger-menu">
+        <button
+          class="hamburger-icon"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="menu-links" id="mobile-menu">
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#experience">Compétences</a></li>
+          <li><a href="#projects">Projets</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
     </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Herinandrianina</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
     <section id="profile">
       <div class="section__pic-container">
-        <img src="./assets/profile-pic-2.png" alt="Andry profile picture" />
+        <img
+          src="./assets/profile-pic-2.png"
+          alt="Andry Herinandrianina"
+          width="500"
+          height="500"
+        />
       </div>
       <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
+        <p class="section__text__p1">Bonjour, je suis</p>
         <h1 class="title">Andry Herinandrianina</h1>
-        <p class="section__text__p2">Frontend Developer</p>
+        <p class="section__text__p2">Développeur informatique junior – Systèmes et réseaux</p>
         <div class="btn-container">
-          <button
+          <a
             class="btn btn-color-2"
-            onclick="window.open('./assets/Myresume.pdf')"
+            href="./assets/Myresume.pdf"
+            target="_blank"
+            rel="noopener"
           >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
+            Télécharger le CV
+          </a>
+          <a class="btn btn-color-1" href="#contact">
+            Me contacter
+          </a>
         </div>
         <div id="socials-container">
-          <img
-            src="./assets/facebook.256x256.png"
-            alt="Facebook profile"
-            class="icon"
-            onclick="location.href='https://Facebook.com/'"
-          />
-          <img
-            src="./assets/brand-telegram.256x230.png"
-            alt="Telegram profile"
-            class="icon"
-            onclick="location.href='https://Telegram.org/'"
-          />
+          <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Profil Facebook"
+          >
+            <img
+              src="./assets/facebook.256x256.png"
+              alt=""
+              class="icon"
+              width="32"
+              height="32"
+            />
+          </a>
+          <a
+            href="https://telegram.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Profil Telegram"
+          >
+            <img
+              src="./assets/brand-telegram.256x230.png"
+              alt=""
+              class="icon"
+              width="32"
+              height="32"
+            />
+          </a>
         </div>
       </div>
     </section>
     <section id="about">
-      <h1 class="title">About Me</h1>
+      <h1 class="title">À propos</h1>
       <div class="section-container">
         <div class="section__pic-container">
           <img
             src="./assets/about-pic.jpeg"
             alt="about picture"
             class="about-pic"
+            width="500"
+            height="500"
+            loading="lazy"
           />
         </div>
         <div class="about-details-container">
@@ -89,8 +146,8 @@
                 alt="Experience icon"
                 class="icon"
               />
-              <h3>Experience</h3>
-              <p>Beginner <br />Frontend Development</p>
+              <h3>Expérience</h3>
+              <p>Étudiant junior<br />Systèmes, réseaux et développement</p>
             </div>
             <div class="details-container">
               <img
@@ -98,27 +155,27 @@
                 alt="Education icon"
                 class="icon"
               />
-              <h3>Education</h3>
-              <p>Bachelors Degree</p>
+              <h3>Formation</h3>
+              <p>Licence 3<br />Informatique – Systèmes et réseaux</p>
             </div>
           </div>
           <div class="text-container">
             <p>
-              I’m Andry and I'm currently working on honing my programming skills and building various web applications.<br>
-              I’m currently learning development, focusing on web development, coding languages, and software engineering principles. <br>
-              I’m looking to collaborate on exciting projects that challenge my coding abilities and allow me to contribute to innovative solutions. <br>
-              I’m looking for help with advanced front-end design techniques and mastering frontend development.
+              Étudiant en informatique, spécialisé en systèmes et réseaux, avec des connaissances en développement logiciel, administration des systèmes, configuration réseau et gestion de bases de données.<br>
+              Intéressé par les infrastructures informatiques, la programmation et les nouvelles technologies, je développe mes compétences à travers des projets académiques et des travaux pratiques.<br>
+              Rigoureux, curieux et motivé, je souhaite participer à des projets informatiques, mettre mes connaissances en pratique dans un environnement professionnel et approfondir mes compétences techniques.<br>
+              J'ai également participé à la gestion d'une association d'accompagnement des personnes sourdes, en développant mon intérêt pour l'inclusion, le leadership et l'organisation associative.
             </p>
           </div>
         </div>
       </div>
     </section>
     <section id="experience">
-      <h1 class="title">Experience</h1>
+      <h1 class="title">Compétences</h1>
       <div class="experience-details-container">
         <div class="about-containers">
           <div class="details-container">
-            <h2 class="experience-sub-title"> Web Development</h2>
+            <h2 class="experience-sub-title">Développement</h2>
             <div class="article-container">
               <article>
                 <img
@@ -128,7 +185,7 @@
                 />
                 <div>
                   <h3>HTML</h3>
-                  <p>Intermediate</p>
+                  <p>Intermédiaire</p>
                 </div>
               </article>
               <article>
@@ -139,7 +196,7 @@
                 />
                 <div>
                   <h3>CSS</h3>
-                  <p>Intermediate</p>
+                  <p>Intermédiaire</p>
                 </div>
               </article>
               <article>
@@ -149,8 +206,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>C++</h3>
-                  <p>Intermediate</p>
+                  <h3>Java</h3>
+                  <p>Pratique académique</p>
                 </div>
               </article>
               <article>
@@ -161,7 +218,7 @@
                 />
                 <div>
                   <h3>JavaScript</h3>
-                  <p>Basic</p>
+                  <p>Intermédiaire</p>
                 </div>
               </article>
               <article>
@@ -171,8 +228,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>Python</h3>
-                  <p>Basic</p>
+                  <h3>Python / Django</h3>
+                  <p>Notions</p>
                 </div>
               </article>
               <article>
@@ -182,14 +239,14 @@
                   class="icon"
                 />
                 <div>
-                  <h3>Algorithm</h3>
-                  <p>Intermediate</p>
+                  <h3>Spring Boot / REST</h3>
+                  <p>Notions pratiques</p>
                 </div>
               </article>
             </div>
           </div>
           <div class="details-container">
-            <h2 class="experience-sub-title">Web Development</h2>
+            <h2 class="experience-sub-title">Systèmes et réseaux</h2>
             <div class="article-container">
               <article>
                 <img
@@ -198,8 +255,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>MySQL</h3>
-                  <p>Basic</p>
+                  <h3>Linux / Bash</h3>
+                  <p>Pratique</p>
                 </div>
               </article>
               <article>
@@ -209,8 +266,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>React JS</h3>
-                  <p>Basic</p>
+                  <h3>Réseaux Cisco</h3>
+                  <p>Pratique</p>
                 </div>
               </article>
               <article>
@@ -220,8 +277,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>Wordpress</h3>
-                  <p>Intermediate</p>
+                  <h3>pfSense / VirtualBox</h3>
+                  <p>Travaux pratiques</p>
                 </div>
               </article>
               <article>
@@ -231,8 +288,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
+                  <h3>MySQL / PostgreSQL</h3>
+                  <p>Pratique</p>
                 </div>
               </article>
             </div>
@@ -241,63 +298,85 @@
       </div>
     </section>
     <section id="projects">
-      <h1 class="title">Projects</h1>
+      <h1 class="title">Projets</h1>
       <div class="experience-details-container">
         <div class="about-containers">
           <div class="details-container color-container">
             <div class="article-container">
               <img
                 src="./assets/project-one.jpeg"
-                alt="Project 1"
+                alt="Application de covoiturage géolocalisé"
                 class="project-img"
+                width="600"
+                height="400"
+                loading="lazy"
               />
             </div>
-            <h2 class="experience-sub-title project-title">Arduino vehicle</h2>
+            <h2 class="experience-sub-title project-title">Covoiturage géolocalisé</h2>
+            <p>
+              Application Java/Spring Boot avec API REST, PostgreSQL/PostGIS,
+              matching géospatial, paiement MVola et notifications Firebase.
+            </p>
             <div class="btn-container">
-              <button
+              <a
                 class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Github
-              </button>
-              <button
+              </a>
+              <a
                 class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Live Demo
-              </button>
+              </a>
             </div>
           </div>
           <div class="details-container color-container">
             <div class="article-container">
               <img
                 src="./assets/project-two.JPG"
-                alt="Project 2"
+                alt="Travaux pratiques de configuration réseau"
                 class="project-img"
+                width="600"
+                height="400"
+                loading="lazy"
               />
             </div>
-            <h2 class="experience-sub-title project-title">Madagascar travel guide</h2>
+            <h2 class="experience-sub-title project-title">Travaux pratiques réseau</h2>
+            <p>
+              Configuration EtherChannel et HSRP, installation de pfSense,
+              virtualisation avec VirtualBox et diagnostic réseau.
+            </p>
             <div class="btn-container">
-              <button
+              <a
                 class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Github
-              </button>
-              <button
+              </a>
+              <a
                 class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Live Demo
-              </button>
+              </a>
             </div>
           </div>
         </div>
       </div>
     </section>
     <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
+      <p class="section__text__p1">Restons en contact</p>
+      <h1 class="title">Me contacter</h1>
       <div class="contact-info-upper-container">
         <div class="contact-info-container">
           <img
@@ -313,7 +392,15 @@
             alt="Telegram icon"
             class="icon contact-icon"
           />
-          <p><a href="https://www.linkedin.com">Telegram</a></p>
+          <p>
+            <a
+              href="https://telegram.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Telegram
+            </a>
+          </p>
         </div>
       </div>
     </section>
@@ -321,14 +408,17 @@
       <nav>
         <div class="nav-links-container">
           <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#experience">Compétences</a></li>
+            <li><a href="#projects">Projets</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
       </nav>
-      <p>Copyright &#169; 2024 Andry Herinandrianina. All Rights Reserved.</p>
+      <p>
+        Copyright &#169; <span id="current-year">2026</span> Andry
+        Herinandrianina. All Rights Reserved.
+      </p>
     </footer>
     <script src="script.js"></script>
   </body>

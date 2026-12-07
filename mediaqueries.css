@@ -1,6 +1,6 @@
 @media screen and (max-width: 1400px) {
   #profile {
-    height: 83vh;
+    min-height: 83vh;
     margin-bottom: 6rem;
   }
   .about-containers {
@@ -50,10 +50,10 @@
 @media screen and (max-width: 600px) {
   #contact,
   footer {
-    height: 40vh;
+    min-height: 40vh;
   }
   #profile {
-    height: 83vh;
+    min-height: 83vh;
     margin-bottom: 0;
   }
   article {
@@ -99,5 +99,58 @@
   }
   .text-container {
     text-align: justify;
+  }
+  section {
+    padding: 5rem 1.25rem;
+  }
+  #profile {
+    gap: 2.5rem;
+  }
+  #profile .section__pic-container {
+    width: min(78vw, 320px);
+    height: min(78vw, 320px);
+  }
+  .section__text {
+    text-align: center;
+  }
+  .section__text__p1 {
+    margin-inline: auto;
+  }
+  .title,
+  section > .title {
+    margin-inline: auto;
+    text-align: center;
+  }
+  .btn-container,
+  #socials-container {
+    justify-content: center;
+  }
+  .project-img {
+    height: 220px;
+  }
+  .contact-info-upper-container {
+    width: calc(100% - 2rem);
+  }
+  .contact-info-container p {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
   }
 }
